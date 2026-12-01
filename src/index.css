@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+body {
+  background-color: #06130d;
+  color: #ecfdf5;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
